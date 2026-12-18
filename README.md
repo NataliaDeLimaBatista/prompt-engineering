@@ -1,20 +1,25 @@
+[English](README.md) | [🇧🇷 Português (Brasil)](README.pt-BR.md)
+
+![Natália · BR → Shanghai](signal.svg)
+
 # Prompt Engineering
 
-Research papers and practical guides for writing prompts for text and image generation.
+Evaluate extraction accuracy separately from formatting.
 
-## Start here
+Beginner · No installation. Use paper or a text editor.
 
-Read the introductory Google Cloud guide, then choose one pattern from *A Prompt Pattern Catalog*. Try the same task with and without the pattern and compare the results.
+**[Try the exercise and check the worked answer](exercise.md)**
 
-## What’s inside
+## Reading path
 
-- [Research papers](research-papers.md) — Surveys and reusable prompt patterns
-- [Practical guides](practical-guides.md) — General prompting, writing revision, and image generation
+Start with the introductory guide. Change one instruction using A Prompt Pattern Catalog. Define success before comparing outputs.
 
-## Add a reference
+- [Practical Guides](practical-guides.md)
+- [Research Papers](research-papers.md)
 
-Add the title and a link to the original source in the relevant file. A sentence about what you learned or why it’s worth reading makes a new article or resource easier to revisit.
 
-<!--
-- [Title](https://example.com) — Why it’s worth reading.
--->
+## Contribute
+
+Open a pull request with both languages, the original source and a test case. Remove personal data from examples.
+
+[Next · ai-agents-and-automation](https://github.com/NataliaDeLimaBatista/ai-agents-and-automation/blob/main/README.md)

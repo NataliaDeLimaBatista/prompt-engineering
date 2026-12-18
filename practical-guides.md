@@ -1,3 +1,5 @@
+[English](practical-guides.md) | [🇧🇷 Português (Brasil)](practical-guides.pt-BR.md)
+
 # Practical Guides
 
 Introductory and product-specific resources for experimenting with prompts.
@@ -25,3 +27,6 @@ Introductory and product-specific resources for experimenting with prompts.
 
 - [How to prompt Gemini 2.5 Flash Image Generation for the best results](https://developers.googleblog.com/en/how-to-prompt-gemini-2-5-flash-image-generation-for-the-best-results/)
 - **DALL·E 3 Your Camera** — from the original notes. For public documentation on the same model, see [OpenAI’s DALL·E 3 model page](https://developers.openai.com/api/docs/models/dall-e-3).
+
+
+[Study guide](README.md)

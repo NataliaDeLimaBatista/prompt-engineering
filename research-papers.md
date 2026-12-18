@@ -1,3 +1,5 @@
+[English](research-papers.md) | [🇧🇷 Português (Brasil)](research-papers.pt-BR.md)
+
 # Research Papers
 
 Surveys and catalogs for understanding common prompting techniques and the tasks they address.
@@ -10,3 +12,6 @@ Surveys and catalogs for understanding common prompting techniques and the tasks
 ## Prompt patterns
 
 - [A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT — White et al. (2023)](https://arxiv.org/abs/2302.11382)
+
+
+[Study guide](README.md)
